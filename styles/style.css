@@ -3,7 +3,6 @@
   padding: 0;
   box-sizing: border-box;
 }
-
 @font-face {
   font-family: "Geologica";
   src: url("../VisitAstana-Fonts/Geologica/Geologica-Regular.woff2")
@@ -21,19 +20,16 @@
 body {
   font-family: "Geologica", sans-serif;
 }
-
 header {
   padding: 20px;
   background-color: transparent;
   background-image: url(../images/Expo2025.jpg);
 }
-
 .nav_menu {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-
 .menu_logo {
   display: flex;
   align-items: center;
@@ -42,24 +38,20 @@ header {
   font-size: 20px;
   font-weight: bold;
 }
-
 .img {
   width: 80px;
   height: 80px;
   margin-right: 10px;
 }
-
 .menu_link {
   text-decoration: none;
   color: #fff;
   margin-left: 5px;
   font-size: 18px;
 }
-
 .menu_link:hover {
   color: #e361a8c8;
 }
-
 .welcome {
   text-align: center;
   padding: 50px;
@@ -74,24 +66,20 @@ header {
   align-items: center;
   justify-content: center;
 }
-
 .welcome_title {
   font-size: 100px;
   margin-bottom: 100px;
   color: #fff;
 }
-
 .welcome_text {
   font-size: 34px;
   margin-right: 55px;
   color: #fff;
 }
-
 .welcome_image {
   max-width: 100%;
   height: auto;
 }
-
 .hero_content {
   display: flex;
   justify-content: center;
@@ -99,13 +87,12 @@ header {
   height: 80vh;
   background-color: black;
 }
-
 h2 {
   color: #fff;
 }
-
 .slides {
   width: 1000px;
+  height: 250px;
   height: 500px;
   border-radius: 20px;
   overflow: hidden;
@@ -115,36 +102,35 @@ h2 {
   border-bottom-left-radius: 24px;
   border-bottom-right-radius: 24px;
   object-fit: cover;
-}
 
+}
 .food_slider h2 {
   text-align: center;
   margin-bottom: 20px;
   font-weight: bolder;
   font-size: 45px;
 }
-
 .slide {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-
 .slide:first-child {
   background: url(../images/sandyq.jpg);
   background-size: cover;
 }
-
 .slide:nth-child(2) {
   background: url(../images/1hr6nddjiffhvygd3gpasy6eg7zsbhyl.png);
   background-size: cover;
 }
-
 .slide:nth-child(3) {
   background: url(../images/h9efu040kqxb4yst47j3cd9we2l644jy.jpg);
   background-size: cover;
 }
-
+.slide:nth-child(4) {
+  background: url(../images/4q7xan28o44r2if4ig1i66wnrzvsyd3a.jpg);
+  background-size: cover;
+}
 .controls {
   display: flex;
   justify-content: space-between;
@@ -152,7 +138,6 @@ h2 {
   height: 100%;
   flex-direction: column;
 }
-
 .slide_prev img,
 .slide_next img {
   width: 45px;
@@ -163,29 +148,27 @@ h2 {
   opacity: 0.4;
 }
 
-.slider__buttons-link {
+.slider_buttons-link {
   display: inline-block;
   width: 15px;
   height: 15px;
   background-color: gray;
   margin: 20px 10px;
   border-radius: 50%;
-  transition: 0.3s;
+  transition: 2s;
 }
-
 .slider__buttons-link:hover {
   background-color: #e361a8c8;
 }
-
 .slider__buttons {
   display: flex;
   justify-content: center;
 }
-
 .opisanie {
   text-align: center;
   font-size: 16px;
   margin: auto;
+  padding: auto;
   color: #fff;
   background-color: black;
   border-top: 2px solid #fff;
@@ -195,15 +178,12 @@ h2 {
   border-bottom-right-radius: 24px;
   overflow: hidden;
 }
-
 .second_opisanie {
   margin-top: 20px;
 }
-
 .third_opisanie {
   margin-top: 20px;
 }
-
 .ekskursia {
   display: flex;
   flex-direction: column;
@@ -215,7 +195,6 @@ h2 {
   margin-top: 100px;
   text-align: center;
 }
-
 .ekskursia img {
   width: 100%;
   height: 300px;
@@ -223,25 +202,22 @@ h2 {
   border-radius: 34px;
   border: 2px solid #fff;
 }
-
 .ekskursia1 h3 {
   text-align: center;
   margin-bottom: 50px;
   font-size: 34px;
 }
-
 .ekskursia3 h3 {
   text-align: center;
   color: orange;
 }
-
 .ekskursia p {
   margin-top: 12px;
   font-size: 18px;
-  color: #4a2c2a;
-  line-height: 1.5;
+  background-image: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  background-clip: text;
+  color: transparent;
 }
-
 .buy-btn {
   text-decoration: none;
   border: 2px solid #e16868;
@@ -249,17 +225,14 @@ h2 {
   background-color: #e16868;
   color: #fff;
   display: inline-block;
-  padding: 10px 24px;
   margin-top: 20px;
 }
-
 .buy-btn:hover {
   cursor: pointer;
   background-color: transparent;
   color: #e16868;
   transition: 0.5s;
 }
-
 .tickets h1 {
   background-image: linear-gradient(95deg, #f97c33 0%, rgb(246, 11, 246) 100%);
   background-clip: text;
@@ -267,18 +240,15 @@ h2 {
   font-weight: bold;
   font-size: 65px;
 }
-
 .events {
   display: flex;
   align-items: center;
   margin-top: 34px;
   margin: 20px;
 }
-
 .events h3 {
   text-align: center;
 }
-
 .events img {
   width: 100%;
   height: 320px;
@@ -286,7 +256,6 @@ h2 {
   border-radius: 24px;
   margin-bottom: 16px;
 }
-
 .event-btn {
   text-decoration: none;
   background-color: #e16868;
@@ -295,27 +264,24 @@ h2 {
   border-radius: 20px;
   margin-top: 20px;
 }
-
-.event-btn:hover {
+.event-btn:hover{
   cursor: pointer;
   background-color: transparent;
   color: #ec6a0d;
   transition: 0.5s;
 }
-
 .footer {
   background-color: #fff;
   color: #f97c33;
-  padding: 20px;
-  margin: 20px;
+  padding: 20px 0;
   margin-top: 55px;
   width: 80%;
+  margin: 20px;
+  padding: 20px;
 }
-
 ul li {
   list-style: none;
 }
-
 .footer_links a {
   text-decoration: none;
   color: #f97c33;
@@ -325,47 +291,33 @@ ul li {
    Мобильная адаптация (телефоны и узкие планшеты)
    ========================================================== */
 @media (max-width: 768px) {
+  /* --- Общее: страховка от горизонтальной прокрутки --- */
   html,
   body {
     max-width: 100%;
     overflow-x: hidden;
   }
-  img[src*="rus_1_red"] {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    max-height: 240px !important;
-    object-fit: cover !important;
-    display: block !important;
-    margin: 0 auto !important;
-  }
-
-
-
   img {
     max-width: 100%;
   }
 
+  /* --- Шапка и меню: одна колонка --- */
   header {
     padding: 12px 16px;
   }
-
   .nav_menu {
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 10px;
   }
-
   .menu_logo {
     font-size: 18px;
   }
-
   .img {
     width: 56px;
     height: 56px;
   }
-
   .menu_link {
     margin-left: 0;
     font-size: 16px;
@@ -373,52 +325,47 @@ ul li {
     padding: 6px 0;
   }
 
+  /* --- Приветственный экран --- */
   .welcome {
     flex-direction: column;
     height: auto;
     min-height: 420px;
     padding: 32px 16px;
   }
-
   .welcome_title {
     font-size: clamp(32px, 10vw, 48px);
     margin-bottom: 24px;
     overflow-wrap: anywhere;
   }
-
   .welcome_text {
     font-size: 18px;
     margin-right: 0;
   }
 
+  /* --- Рестораны: слайдер и описания --- */
   .hero_content {
     height: auto;
     padding: 24px 16px 8px;
   }
-
   .food_slider {
     width: 100%;
   }
-
   .food_slider h2 {
     font-size: 28px;
     margin-bottom: 16px;
   }
-
   .slides {
     width: 100%;
     height: 260px;
     margin: 0;
     border-radius: 16px;
   }
-
   .slide_prev img,
   .slide_next img {
     width: 36px;
     height: 36px;
     margin: 10px;
   }
-
   .opisanie {
     padding: 16px;
     font-size: 15px;
@@ -426,12 +373,12 @@ ul li {
     text-align: left;
     border-radius: 0 0 16px 16px;
   }
-
   .second_opisanie,
   .third_opisanie {
     margin-top: 16px;
   }
 
+  /* --- Экскурсии: карточки в одну колонку --- */
   .ekskursia {
     margin-top: 40px;
     padding: 0 16px;
@@ -439,13 +386,11 @@ ul li {
     align-items: stretch;
     gap: 40px;
   }
-
   .ekskursia1,
   .ekskursia2,
   .ekskursia3 {
     width: 100%;
   }
-
   .ekskursia h3,
   .ekskursia1 h3,
   .ekskursia3 h3 {
@@ -454,17 +399,29 @@ ul li {
     margin-bottom: 16px;
     overflow-wrap: break-word;
   }
-
+  .ekskursia1,
+  .ekskursia2,
+  .ekskursia3 {
+    min-width: 0;
+    overflow: hidden;
+  }
   .ekskursia img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
     height: 220px;
     border-radius: 24px;
   }
-
+  /* Автобус: показываем картинку целиком, без обрезки и без вылета за экран */
+  .ekskursia1 img {
+    height: auto;
+    max-height: 300px;
+    object-fit: contain;
+  }
   .ekskursia p {
     font-size: 16px;
     line-height: 1.5;
   }
-
   .buy-btn {
     display: block;
     width: 100%;
@@ -472,40 +429,35 @@ ul li {
     margin-top: 16px;
   }
 
+  /* --- Афиша: карточки в одну колонку --- */
   .tickets {
     padding: 0 16px;
     margin-top: 40px;
   }
-
   .tickets h1 {
     font-size: 36px;
     line-height: 1.15;
   }
-
   .events {
     flex-direction: column;
     align-items: stretch;
     gap: 32px;
     margin: 20px 0;
   }
-
   .kino,
   .concert,
   .sport {
     width: 100%;
   }
-
   .events h3 {
     font-size: 20px;
     margin-bottom: 12px;
     overflow-wrap: break-word;
   }
-
   .events img {
     height: 220px;
     border-radius: 20px;
   }
-
   .event-btn {
     display: block;
     width: 100%;
@@ -514,13 +466,13 @@ ul li {
     text-align: center;
   }
 
+  /* --- Подвал --- */
   .footer {
     width: 100%;
     margin: 32px 0 0;
     padding: 20px 16px;
     text-align: center;
   }
-
   .footer_links {
     display: flex;
     flex-direction: column;
@@ -529,29 +481,25 @@ ul li {
   }
 }
 
+/* Совсем узкие телефоны */
 @media (max-width: 380px) {
   .menu_link {
     font-size: 15px;
   }
-
   .welcome_text {
     font-size: 16px;
   }
-
   .food_slider h2 {
     font-size: 24px;
   }
-
   .slides {
     height: 220px;
   }
-
   .ekskursia h3,
   .ekskursia1 h3,
   .ekskursia3 h3 {
     font-size: 21px;
   }
-
   .tickets h1 {
     font-size: 30px;
   }
