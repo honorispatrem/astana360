@@ -330,12 +330,16 @@ ul li {
     max-width: 100%;
     overflow-x: hidden;
   }
-  .ekskursia img {
+  img[src*="rus_1_red"] {
     width: 100% !important;
     max-width: 100% !important;
-    height: 220px !important;
+    height: auto !important;
+    max-height: 240px !important;
     object-fit: cover !important;
+    display: block !important;
+    margin: 0 auto !important;
   }
+
 
 
   img {
