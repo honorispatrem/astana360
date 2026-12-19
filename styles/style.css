@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Geologica";
+  src: url("../VisitAstana-Fonts/Geologica/Geologica-Regular.woff2")
+    format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Geologica";
+  src: url("../VisitAstana-Fonts/Geologica/Geologica-Bold700.woff2")
+    format("woff2");
+  font-weight: 700;
+}
+
+body {
+  font-family: "Geologica", sans-serif;
+}
+header {
+  padding: 20px;
+  background-color: transparent;
+  background-image: url(../images/Expo2025.jpg);
+}
+.nav_menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.menu_logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+.img {
+  width: 80px;
+  height: 80px;
+  margin-right: 10px;
+}
+.menu_link {
+  text-decoration: none;
+  color: #fff;
+  margin-left: 5px;
+  font-size: 18px;
+}
+.menu_link:hover {
+  color: #e361a8c8;
+}
+.welcome {
+  text-align: center;
+  padding: 50px;
+  margin-top: auto;
+  background-image: url("../images/Expo2025.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 700px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.welcome_title {
+  font-size: 100px;
+  margin-bottom: 100px;
+  color: #fff;
+}
+.welcome_text {
+  font-size: 34px;
+  margin-right: 55px;
+  color: #fff;
+}
+.welcome_image {
+  max-width: 100%;
+  height: auto;
+}
+.hero_content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  background-color: black;
+}
+h2 {
+  color: #fff;
+}
+.slides {
+  width: 1000px;
+  height: 250px;
+  height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  scroll-behavior: smooth;
+  margin-right: 80%;
+  margin-left: 20px;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  object-fit: cover;
+
+}
+.food_slider h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bolder;
+  font-size: 45px;
+}
+.slide {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.slide:first-child {
+  background: url(../images/sandyq.jpg);
+  background-size: cover;
+}
+.slide:nth-child(2) {
+  background: url(../images/1hr6nddjiffhvygd3gpasy6eg7zsbhyl.png);
+  background-size: cover;
+}
+.slide:nth-child(3) {
+  background: url(../images/h9efu040kqxb4yst47j3cd9we2l644jy.jpg);
+  background-size: cover;
+}
+.slide:nth-child(4) {
+  background: url(../images/4q7xan28o44r2if4ig1i66wnrzvsyd3a.jpg);
+  background-size: cover;
+}
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  flex-direction: column;
+}
+.slide_prev img,
+.slide_next img {
+  width: 45px;
+  height: 45px;
+  margin: 15px;
+  transform: rotate(90deg);
+  filter: invert(1);
+  opacity: 0.4;
+}
+
+.slider_buttons-link {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background-color: gray;
+  margin: 20px 10px;
+  border-radius: 50%;
+  transition: 2s;
+}
+.slider__buttons-link:hover {
+  background-color: #e361a8c8;
+}
+.slider__buttons {
+  display: flex;
+  justify-content: center;
+}
+.opisanie {
+  text-align: center;
+  font-size: 16px;
+  margin: auto;
+  padding: auto;
+  color: #fff;
+  background-color: black;
+  border-top: 2px solid #fff;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  overflow: hidden;
+}
+.second_opisanie {
+  margin-top: 20px;
+}
+.third_opisanie {
+  margin-top: 20px;
+}
+.ekskursia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  color: orange;
+  font-size: 20px;
+  margin-top: 100px;
+  text-align: center;
+}
+.ekskursia img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 34px;
+  border: 2px solid #fff;
+}
+.ekskursia1 h3 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 34px;
+}
+.ekskursia3 h3 {
+  text-align: center;
+  color: orange;
+}
+.ekskursia p {
+  margin-top: 12px;
+  font-size: 18px;
+  background-image: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  background-clip: text;
+  color: transparent;
+}
+.buy-btn {
+  text-decoration: none;
+  border: 2px solid #e16868;
+  border-radius: 20px;
+  background-color: #e16868;
+  color: #fff;
+  display: inline-block;
+  margin-top: 20px;
+}
+.buy-btn:hover {
+  cursor: pointer;
+  background-color: transparent;
+  color: #e16868;
+  transition: 0.5s;
+}
+.tickets h1 {
+  background-image: linear-gradient(95deg, #f97c33 0%, rgb(246, 11, 246) 100%);
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+  font-size: 65px;
+}
+.events {
+  display: flex;
+  align-items: center;
+  margin-top: 34px;
+  margin: 20px;
+}
+.events h3 {
+  text-align: center;
+}
+.events img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 24px;
+  margin-bottom: 16px;
+}
+.event-btn {
+  text-decoration: none;
+  background-color: #e16868;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+.event-btn:hover{
+  cursor: pointer;
+  background-color: transparent;
+  color: #ec6a0d;
+  transition: 0.5s;
+}
+.footer {
+  background-color: #fff;
+  color: #f97c33;
+  padding: 20px 0;
+  margin-top: 55px;
+  width: 80%;
+  margin: 20px;
+  padding: 20px;
+}
+ul li {
+  list-style: none;
+}
+.footer_links a {
+  text-decoration: none;
+  color: #f97c33;
+}
